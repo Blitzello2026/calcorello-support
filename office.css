@@ -139,3 +139,27 @@ footer {background:white;border-top:1px solid var(--line);padding:1.45rem 0;colo
 .hero .links a {color:white;text-decoration:underline}
 .hero .links {margin-bottom:1.75rem}
 .hero .links a:hover {color:var(--peach)}
+
+.language-strip{background:#edf5f1;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.language-strip nav{margin:auto;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.15rem;padding:.38rem 0}
+.language-strip a{justify-content:center;text-align:center;border-radius:.72rem;font-size:.95rem;color:var(--ink);font-weight:550;padding:.15rem .1rem;line-height:1.2}
+.language-strip a:hover{background:#dcece5}
+.language-strip a[aria-current]{background:var(--ink);color:#fff;text-decoration:none;font-weight:690}
+.home{max-width:62rem;padding-block:2.5rem}
+.home .brand{margin-bottom:1.6rem;display:inline-flex}
+.home .hero{margin:0;padding:clamp(1.7rem,5vw,3rem)}
+.home .hero h1{max-width:none;font-size:clamp(1.85rem,5vw,3.3rem)}
+.home .hero p{margin-top:.25rem;font-size:clamp(1.2rem,4vw,2rem);font-weight:550;letter-spacing:-.03em;color:var(--peach)}
+.directory{margin-top:1.5rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.directory section{background:white;border:1px solid var(--line);border-radius:1rem;padding:1.25rem 1.4rem .8rem;box-shadow:var(--shadow)}
+.directory h2{font-size:1.35rem}
+.directory h2 a{display:flex;justify-content:space-between;align-items:center;color:var(--ink);gap:.65rem;min-height:2.8rem;text-decoration:none}
+.directory h2 a:hover{text-decoration:underline}
+.directory h2 a span{color:var(--green);font-weight:450}
+.directory .links{gap:.15rem 1.1rem;border-top:1px solid var(--line);margin-top:.5rem;padding-top:.25rem}
+.directory .links a{color:var(--green);font-size:.98rem}
+@media(max-width:54rem){.language-strip nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:46rem){.home{padding-block:1.4rem}.home .brand{margin-bottom:1rem}.directory{gap:.65rem;grid-template-columns:1fr;margin-top:1rem}.directory section{padding:.75rem 1rem .5rem}.directory .links{margin-top:.2rem;padding-top:0}.language-strip a{font-size:.875rem}}
+@media(max-width:23rem){.language-strip nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:18rem){.language-strip nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.directory{display:block}.directory .links{display:flex}}
